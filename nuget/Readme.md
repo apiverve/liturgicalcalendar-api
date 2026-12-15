@@ -378,6 +378,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-01": [
       {
         "id": "mary_mother_of_god",
+        "name": "The Octave Day of the Nativity of the Lord: Solemnity of Mary, the Holy Mother of God",
         "precedence": "GENERAL_SOLEMNITY_3",
         "rank": "SOLEMNITY",
         "isHolyDayOfObligation": true,
@@ -390,6 +391,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-02": [
       {
         "id": "basil_the_great_and_gregory_nazianzen_bishops",
+        "name": "Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church",
         "precedence": "GENERAL_MEMORIAL_10",
         "rank": "MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -399,6 +401,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "christmas_time_january_2",
+          "name": "January 2",
           "date": "2026-01-02",
           "dateDef": {
             "dateFn": "weekdayBeforeEpiphany",
@@ -460,6 +463,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-03": [
       {
         "id": "christmas_time_january_3",
+        "name": "January 3",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -470,6 +474,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
       },
       {
         "id": "most_holy_name_of_jesus",
+        "name": "The Most Holy Name of Jesus",
         "precedence": "OPTIONAL_MEMORIAL_12",
         "rank": "OPTIONAL_MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -479,6 +484,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "christmas_time_january_3",
+          "name": "January 3",
           "precedence": "WEEKDAY_13",
           "rank": "WEEKDAY",
           "isHolyDayOfObligation": false,
@@ -492,6 +498,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-04": [
       {
         "id": "second_sunday_after_christmas",
+        "name": "Second Sunday after the Nativity of the Lord",
         "precedence": "UNPRIVILEGED_SUNDAY_6",
         "rank": "SUNDAY",
         "isHolyDayOfObligation": true,
@@ -504,6 +511,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-05": [
       {
         "id": "christmas_time_january_5",
+        "name": "January 5",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -516,6 +524,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-06": [
       {
         "id": "epiphany_of_the_lord",
+        "name": "The Epiphany of the Lord",
         "precedence": "PROPER_OF_TIME_SOLEMNITY_2",
         "rank": "SOLEMNITY",
         "isHolyDayOfObligation": true,
@@ -528,6 +537,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-07": [
       {
         "id": "wednesday_after_epiphany",
+        "name": "Wednesday after the Epiphany of the Lord",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -538,6 +548,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
       },
       {
         "id": "raymond_of_penyafort_priest",
+        "name": "Saint Raymond of Penyafort, Priest",
         "precedence": "OPTIONAL_MEMORIAL_12",
         "rank": "OPTIONAL_MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -547,6 +558,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "wednesday_after_epiphany",
+          "name": "Wednesday after the Epiphany of the Lord",
           "precedence": "WEEKDAY_13",
           "rank": "WEEKDAY",
           "isHolyDayOfObligation": false,
@@ -560,6 +572,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-08": [
       {
         "id": "thursday_after_epiphany",
+        "name": "Thursday after the Epiphany of the Lord",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -572,6 +585,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-09": [
       {
         "id": "friday_after_epiphany",
+        "name": "Friday after the Epiphany of the Lord",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -584,6 +598,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-10": [
       {
         "id": "saturday_after_epiphany",
+        "name": "Saturday after the Epiphany of the Lord",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -596,6 +611,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-11": [
       {
         "id": "baptism_of_the_lord",
+        "name": "The Baptism of the Lord",
         "precedence": "PROPER_OF_TIME_SOLEMNITY_2",
         "rank": "SOLEMNITY",
         "isHolyDayOfObligation": true,
@@ -608,6 +624,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-12": [
       {
         "id": "ordinary_time_1_monday",
+        "name": "Monday of the first week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -620,6 +637,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-13": [
       {
         "id": "ordinary_time_1_tuesday",
+        "name": "Tuesday of the first week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -630,6 +648,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
       },
       {
         "id": "hilary_of_poitiers_bishop",
+        "name": "Saint Hilary, Bishop and Doctor of the Church",
         "precedence": "OPTIONAL_MEMORIAL_12",
         "rank": "OPTIONAL_MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -639,6 +658,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "ordinary_time_1_tuesday",
+          "name": "Tuesday of the first week of Ordinary Time",
           "precedence": "WEEKDAY_13",
           "rank": "WEEKDAY",
           "isHolyDayOfObligation": false,
@@ -652,6 +672,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-14": [
       {
         "id": "ordinary_time_1_wednesday",
+        "name": "Wednesday of the first week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -664,6 +685,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-15": [
       {
         "id": "ordinary_time_1_thursday",
+        "name": "Thursday of the first week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -676,6 +698,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-16": [
       {
         "id": "ordinary_time_1_friday",
+        "name": "Friday of the first week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -688,6 +711,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-17": [
       {
         "id": "anthony_of_egypt_abbot",
+        "name": "Saint Anthony, Abbot",
         "precedence": "GENERAL_MEMORIAL_10",
         "rank": "MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -697,6 +721,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "ordinary_time_1_saturday",
+          "name": "Saturday of the first week of Ordinary Time",
           "date": "2026-01-17",
           "dateDef": {
             "dateFn": "dateOfOrdinaryTime",
@@ -759,6 +784,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-18": [
       {
         "id": "ordinary_time_2_sunday",
+        "name": "Second Sunday in Ordinary Time",
         "precedence": "UNPRIVILEGED_SUNDAY_6",
         "rank": "SUNDAY",
         "isHolyDayOfObligation": true,
@@ -771,6 +797,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-19": [
       {
         "id": "ordinary_time_2_monday",
+        "name": "Monday of the second week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -783,6 +810,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-20": [
       {
         "id": "ordinary_time_2_tuesday",
+        "name": "Tuesday of the second week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -793,6 +821,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
       },
       {
         "id": "fabian_i_pope",
+        "name": "Saint Fabian, Pope and Martyr",
         "precedence": "OPTIONAL_MEMORIAL_12",
         "rank": "OPTIONAL_MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -802,6 +831,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "ordinary_time_2_tuesday",
+          "name": "Tuesday of the second week of Ordinary Time",
           "precedence": "WEEKDAY_13",
           "rank": "WEEKDAY",
           "isHolyDayOfObligation": false,
@@ -813,6 +843,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
       },
       {
         "id": "sebastian_of_milan_martyr",
+        "name": "Saint Sebastian, Martyr",
         "precedence": "OPTIONAL_MEMORIAL_12",
         "rank": "OPTIONAL_MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -822,6 +853,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "ordinary_time_2_tuesday",
+          "name": "Tuesday of the second week of Ordinary Time",
           "precedence": "WEEKDAY_13",
           "rank": "WEEKDAY",
           "isHolyDayOfObligation": false,
@@ -835,6 +867,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-21": [
       {
         "id": "agnes_of_rome_virgin",
+        "name": "Saint Agnes, Virgin and Martyr",
         "precedence": "GENERAL_MEMORIAL_10",
         "rank": "MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -844,6 +877,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "ordinary_time_2_wednesday",
+          "name": "Wednesday of the second week of Ordinary Time",
           "date": "2026-01-21",
           "dateDef": {
             "dateFn": "dateOfOrdinaryTime",
@@ -906,6 +940,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-22": [
       {
         "id": "ordinary_time_2_thursday",
+        "name": "Thursday of the second week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -916,6 +951,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
       },
       {
         "id": "vincent_of_saragossa_deacon",
+        "name": "Saint Vincent, Deacon and Martyr",
         "precedence": "OPTIONAL_MEMORIAL_12",
         "rank": "OPTIONAL_MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -925,6 +961,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "ordinary_time_2_thursday",
+          "name": "Thursday of the second week of Ordinary Time",
           "precedence": "WEEKDAY_13",
           "rank": "WEEKDAY",
           "isHolyDayOfObligation": false,
@@ -938,6 +975,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-23": [
       {
         "id": "ordinary_time_2_friday",
+        "name": "Friday of the second week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -950,6 +988,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-24": [
       {
         "id": "francis_de_sales_bishop",
+        "name": "Saint Francis de Sales, Bishop and Doctor of the Church",
         "precedence": "GENERAL_MEMORIAL_10",
         "rank": "MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -959,6 +998,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "ordinary_time_2_saturday",
+          "name": "Saturday of the second week of Ordinary Time",
           "date": "2026-01-24",
           "dateDef": {
             "dateFn": "dateOfOrdinaryTime",
@@ -1021,6 +1061,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-25": [
       {
         "id": "sunday_of_the_word_of_god",
+        "name": "Third Sunday in Ordinary Time, or Sunday of the Word of God",
         "precedence": "UNPRIVILEGED_SUNDAY_6",
         "rank": "SUNDAY",
         "isHolyDayOfObligation": true,
@@ -1033,6 +1074,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-26": [
       {
         "id": "timothy_of_ephesus_and_titus_of_crete_bishops",
+        "name": "Saints Timothy and Titus, Bishops",
         "precedence": "GENERAL_MEMORIAL_10",
         "rank": "MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -1042,6 +1084,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "ordinary_time_3_monday",
+          "name": "Monday of the third week of Ordinary Time",
           "date": "2026-01-26",
           "dateDef": {
             "dateFn": "dateOfOrdinaryTime",
@@ -1104,6 +1147,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-27": [
       {
         "id": "ordinary_time_3_tuesday",
+        "name": "Tuesday of the third week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -1114,6 +1158,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
       },
       {
         "id": "angela_merici_virgin",
+        "name": "Saint Angela Merici, Virgin",
         "precedence": "OPTIONAL_MEMORIAL_12",
         "rank": "OPTIONAL_MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -1123,6 +1168,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "ordinary_time_3_tuesday",
+          "name": "Tuesday of the third week of Ordinary Time",
           "precedence": "WEEKDAY_13",
           "rank": "WEEKDAY",
           "isHolyDayOfObligation": false,
@@ -1136,6 +1182,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-28": [
       {
         "id": "thomas_aquinas_priest",
+        "name": "Saint Thomas Aquinas, Priest and Doctor of the Church",
         "precedence": "GENERAL_MEMORIAL_10",
         "rank": "MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -1145,6 +1192,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "ordinary_time_3_wednesday",
+          "name": "Wednesday of the third week of Ordinary Time",
           "date": "2026-01-28",
           "dateDef": {
             "dateFn": "dateOfOrdinaryTime",
@@ -1207,6 +1255,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-29": [
       {
         "id": "ordinary_time_3_thursday",
+        "name": "Thursday of the third week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -1219,6 +1268,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-30": [
       {
         "id": "ordinary_time_3_friday",
+        "name": "Friday of the third week of Ordinary Time",
         "precedence": "WEEKDAY_13",
         "rank": "WEEKDAY",
         "isHolyDayOfObligation": false,
@@ -1231,6 +1281,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
     "2026-01-31": [
       {
         "id": "john_bosco_priest",
+        "name": "Saint John Bosco, Priest",
         "precedence": "GENERAL_MEMORIAL_10",
         "rank": "MEMORIAL",
         "isHolyDayOfObligation": false,
@@ -1240,6 +1291,7 @@ using (var apiClient = new LiturgicalCalendarAPIClient("[YOUR_API_KEY]"))
         ],
         "weekday": {
           "id": "ordinary_time_3_saturday",
+          "name": "Saturday of the third week of Ordinary Time",
           "date": "2026-01-31",
           "dateDef": {
             "dateFn": "dateOfOrdinaryTime",
