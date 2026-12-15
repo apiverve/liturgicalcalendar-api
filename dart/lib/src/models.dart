@@ -65,6 +65,7 @@ class LiturgicalcalendarData {
 
 class LiturgicalcalendarDataItem {
   String? id;
+  String? name;
   String? precedence;
   String? rank;
   bool? isHolyDayOfObligation;
@@ -73,6 +74,7 @@ class LiturgicalcalendarDataItem {
 
   LiturgicalcalendarDataItem({
     this.id,
+    this.name,
     this.precedence,
     this.rank,
     this.isHolyDayOfObligation,
@@ -82,6 +84,7 @@ class LiturgicalcalendarDataItem {
 
   factory LiturgicalcalendarDataItem.fromJson(Map<String, dynamic> json) => LiturgicalcalendarDataItem(
       id: json['id'],
+      name: json['name'],
       precedence: json['precedence'],
       rank: json['rank'],
       isHolyDayOfObligation: json['isHolyDayOfObligation'],
