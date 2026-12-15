@@ -26,6 +26,7 @@ declare module '@apiverve/liturgicalcalendar' {
 
   interface LiturgicalCalendarData {
       id:                    null | string;
+      name:                  null | string;
       precedence:            Precedence | null;
       rank:                  Rank | null;
       isHolyDayOfObligation: boolean | null;
@@ -59,6 +60,7 @@ declare module '@apiverve/liturgicalcalendar' {
   
   interface Weekday {
       id:                           null | string;
+      name:                         null | string;
       date?:                        Date | null;
       dateDef?:                     DateDef;
       dateExceptions?:              any[];
